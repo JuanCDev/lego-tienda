@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sets y accesorios de construcción. Consulta disponibilidad por WhatsApp." />
+  <title>BrickVault — Sets y accesorios</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"DM Sans"', 'system-ui', 'sans-serif'],
+            display: ['Outfit', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            brick: {
+              red: '#D01012',
+              yellow: '#F2CD37',
+              dark: '#1a1a1a',
+              cream: '#FFF8E7',
+            },
+          },
+          boxShadow: {
+            stud: '0 4px 0 0 rgba(0,0,0,0.15), 0 8px 24px rgba(0,0,0,0.12)',
+            'stud-sm': '0 2px 0 0 rgba(0,0,0,0.12)',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .grain {
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+    }
+  </style>
+</head>
+<body class="font-sans text-brick-dark bg-brick-cream antialiased grain min-h-screen">
+  <header class="sticky top-0 z-50 border-b border-black/5 bg-brick-cream/95 backdrop-blur-md">
+    <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-4 sm:px-6">
+      <a href="#" class="font-display text-xl font-extrabold tracking-tight text-brick-dark">
+        Brick<span class="text-brick-red">Vault</span>
+      </a>
+      <nav class="hidden items-center gap-8 text-sm font-semibold text-brick-dark/80 md:flex">
+        <a href="#catalogo" class="hover:text-brick-red transition-colors">Catálogo</a>
+        <a href="#accesorios" class="hover:text-brick-red transition-colors">Accesorios</a>
+        <a href="#contacto" class="hover:text-brick-red transition-colors">Contacto</a>
+      </nav>
+      <a
+        href="#contacto"
+        class="hidden rounded-lg bg-brick-red px-4 py-2.5 text-sm font-bold text-white shadow-stud-sm transition hover:brightness-110 md:inline-flex"
+      >
+        WhatsApp
+      </a>
+      <button
+        type="button"
+        id="menu-btn"
+        class="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-black/10 bg-white md:hidden"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+        aria-label="Abrir menú"
+      >
+        <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <div id="mobile-nav" class="hidden border-t border-black/5 bg-brick-cream px-4 py-4 md:hidden">
+      <nav class="flex flex-col gap-3 text-sm font-semibold">
+        <a href="#catalogo" class="mobile-link py-2">Catálogo</a>
+        <a href="#accesorios" class="mobile-link py-2">Accesorios</a>
+        <a href="#contacto" class="mobile-link py-2">Contacto</a>
+        <a href="#contacto" class="mt-2 rounded-lg bg-brick-red py-3 text-center font-bold text-white">WhatsApp</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="relative overflow-hidden border-b border-black/5 bg-gradient-to-br from-brick-yellow/30 via-brick-cream to-white px-4 py-16 sm:px-6 sm:py-24">
+      <div class="pointer-events-none absolute -right-24 top-10 h-64 w-64 rounded-3xl bg-brick-red/10 blur-3xl" aria-hidden="true"></div>
+      <div class="pointer-events-none absolute -left-16 bottom-0 h-48 w-48 rounded-full bg-brick-yellow/40 blur-2xl" aria-hidden="true"></div>
+      <div class="relative mx-auto max-w-6xl">
+        <p class="mb-3 inline-flex items-center rounded-full bg-white/80 px-3 py-1 text-xs font-bold uppercase tracking-wider text-brick-red shadow-sm ring-1 ring-black/5">
+          Hecho por aficionados
+        </p>
+        <h1 class="font-display max-w-2xl text-4xl font-extrabold leading-tight tracking-tight text-brick-dark sm:text-5xl lg:text-6xl">
+          Sets, minifiguras y piezas para seguir construyendo.
+        </h1>
+        <p class="mt-6 max-w-xl text-lg text-brick-dark/70">
+          Sin pasarela de pago: eliges lo que te interesa y cerramos el pedido por WhatsApp. Envíos y stock según disponibilidad.
+        </p>
+        <div class="mt-10 flex flex-wrap gap-4">
+          <a
+            href="#catalogo"
+            class="inline-flex items-center justify-center rounded-xl bg-brick-dark px-6 py-3.5 font-bold text-white shadow-stud transition hover:bg-black"
+          >
+            Ver catálogo
+          </a>
+          <a
+            href="#contacto"
+            class="inline-flex items-center justify-center rounded-xl border-2 border-brick-dark bg-white px-6 py-3.5 font-bold text-brick-dark shadow-stud-sm transition hover:bg-brick-cream"
+          >
+            Escribir por WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalogo" class="mx-auto max-w-6xl scroll-mt-24 px-4 py-16 sm:px-6">
+      <div class="mb-10 flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+        <div>
+          <h2 class="font-display text-3xl font-bold text-brick-dark">Sets destacados</h2>
+          <p class="mt-2 text-brick-dark/65">Ejemplos de productos — sustituye por tus sets reales y precios.</p>
+        </div>
+      </div>
+      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <article class="group flex flex-col overflow-hidden rounded-2xl border border-black/8 bg-white shadow-stud transition hover:-translate-y-0.5">
+          <div class="aspect-[4/3] bg-gradient-to-br from-brick-yellow/50 to-orange-100 flex items-center justify-center">
+            <span class="font-display text-6xl font-extrabold text-brick-red/20" aria-hidden="true">🧱</span>
+          </div>
+          <div class="flex flex-1 flex-col p-5">
+            <h3 class="font-display text-lg font-bold text-brick-dark">Ciudad modular — estación</h3>
+            <p class="mt-1 text-sm text-brick-dark/60">Compatible con vías estándar. Caja sellada.</p>
+            <p class="mt-4 font-display text-2xl font-bold text-brick-red">€89</p>
+            <a
+              href="#contacto"
+              data-product="Ciudad modular — estación (€89)"
+              class="whatsapp-product mt-4 inline-flex items-center justify-center rounded-xl bg-brick-red py-3 text-sm font-bold text-white transition hover:brightness-110"
+            >
+              Consultar en WhatsApp
+            </a>
+          </div>
+        </article>
+        <article class="group flex flex-col overflow-hidden rounded-2xl border border-black/8 bg-white shadow-stud transition hover:-translate-y-0.5">
+          <div class="aspect-[4/3] bg-gradient-to-br from-sky-100 to-indigo-100 flex items-center justify-center">
+            <span class="font-display text-6xl font-extrabold text-brick-red/20" aria-hidden="true">🚀</span>
+          </div>
+          <div class="flex flex-1 flex-col p-5">
+            <h3 class="font-display text-lg font-bold text-brick-dark">Exploración espacial</h3>
+            <p class="mt-1 text-sm text-brick-dark/60">Nave + base lunar. Incluye minifigs.</p>
+            <p class="mt-4 font-display text-2xl font-bold text-brick-red">€64</p>
+            <a
+              href="#contacto"
+              data-product="Exploración espacial (€64)"
+              class="whatsapp-product mt-4 inline-flex items-center justify-center rounded-xl bg-brick-red py-3 text-sm font-bold text-white transition hover:brightness-110"
+            >
+              Consultar en WhatsApp
+            </a>
+          </div>
+        </article>
+        <article class="group flex flex-col overflow-hidden rounded-2xl border border-black/8 bg-white shadow-stud transition hover:-translate-y-0.5 sm:col-span-2 lg:col-span-1">
+          <div class="aspect-[4/3] bg-gradient-to-br from-emerald-50 to-teal-100 flex items-center justify-center">
+            <span class="font-display text-6xl font-extrabold text-brick-red/20" aria-hidden="true">🌿</span>
+          </div>
+          <div class="flex flex-1 flex-col p-5">
+            <h3 class="font-display text-lg font-bold text-brick-dark">Botánica — orquídea</h3>
+            <p class="mt-1 text-sm text-brick-dark/60">Decoración para adultos, piezas para exhibir.</p>
+            <p class="mt-4 font-display text-2xl font-bold text-brick-red">€45</p>
+            <a
+              href="#contacto"
+              data-product="Botánica — orquídea (€45)"
+              class="whatsapp-product mt-4 inline-flex items-center justify-center rounded-xl bg-brick-red py-3 text-sm font-bold text-white transition hover:brightness-110"
+            >
+              Consultar en WhatsApp
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="accesorios" class="border-y border-black/5 bg-white/70 scroll-mt-24 px-4 py-16 sm:px-6">
+      <div class="mx-auto max-w-6xl">
+        <h2 class="font-display text-3xl font-bold text-brick-dark">Accesorios y piezas</h2>
+        <p class="mt-2 max-w-2xl text-brick-dark/65">Bases, minifiguras sueltas, luz LED para vitrinas y más. Pregunta por lo que buscas.</p>
+        <ul class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <li class="rounded-xl border border-black/8 bg-brick-cream/80 p-5 shadow-stud-sm">
+            <span class="text-2xl" aria-hidden="true">📦</span>
+            <h3 class="mt-3 font-bold text-brick-dark">Bases y placas</h3>
+            <p class="mt-1 text-sm text-brick-dark/60">Varios tamaños y colores.</p>
+          </li>
+          <li class="rounded-xl border border-black/8 bg-brick-cream/80 p-5 shadow-stud-sm">
+            <span class="text-2xl" aria-hidden="true">👤</span>
+            <h3 class="mt-3 font-bold text-brick-dark">Minifiguras</h3>
+            <p class="mt-1 text-sm text-brick-dark/60">Temáticas y sueltas.</p>
+          </li>
+          <li class="rounded-xl border border-black/8 bg-brick-cream/80 p-5 shadow-stud-sm">
+            <span class="text-2xl" aria-hidden="true">💡</span>
+            <h3 class="mt-3 font-bold text-brick-dark">Iluminación</h3>
+            <p class="mt-1 text-sm text-brick-dark/60">Kits LED para vitrinas.</p>
+          </li>
+          <li class="rounded-xl border border-black/8 bg-brick-cream/80 p-5 shadow-stud-sm">
+            <span class="text-2xl" aria-hidden="true">🔧</span>
+            <h3 class="mt-3 font-bold text-brick-dark">Herramientas</h3>
+            <p class="mt-1 text-sm text-brick-dark/60">Separadores y almacenaje.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contacto" class="mx-auto max-w-6xl scroll-mt-24 px-4 py-16 sm:px-6">
+      <div class="overflow-hidden rounded-3xl bg-brick-dark p-8 text-white shadow-stud sm:p-12">
+        <div class="grid gap-10 lg:grid-cols-2 lg:items-center">
+          <div>
+            <h2 class="font-display text-3xl font-bold sm:text-4xl">¿Listo para tu próximo set?</h2>
+            <p class="mt-4 text-white/75">
+              Escríbenos con el nombre del producto o una foto. Te confirmamos precio, estado del embalaje y opciones de envío o recogida local.
+            </p>
+            <ul class="mt-6 space-y-2 text-sm text-white/80">
+              <li class="flex gap-2"><span class="text-brick-yellow">●</span> Respuesta en horario habitual</li>
+              <li class="flex gap-2"><span class="text-brick-yellow">●</span> Sin comisiones de pasarela</li>
+            </ul>
+          </div>
+          <div class="flex flex-col gap-4">
+            <a
+              id="wa-main"
+              href="https://wa.me/34123456789?text=Hola%2C%20me%20interesa%20consultar%20disponibilidad%20en%20BrickVault."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-3 rounded-2xl bg-[#25D366] px-6 py-4 text-lg font-bold text-white shadow-lg transition hover:brightness-110"
+            >
+              <svg class="h-8 w-8 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.881 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              Abrir WhatsApp
+            </a>
+            <p class="text-center text-xs text-white/50">
+              Cambia el número en el archivo: busca <code class="rounded bg-white/10 px-1">34123456789</code> y pon tu prefijo + número sin espacios ni símbolos.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-black/5 bg-brick-cream px-4 py-10 sm:px-6">
+    <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-6 text-center text-sm text-brick-dark/55 sm:flex-row sm:text-left">
+      <p>© <span id="y"></span> BrickVault. Productos de construcción y coleccionismo.</p>
+      <p class="max-w-md">No estamos afiliados a ninguna marca registrada; los nombres comerciales pertenecen a sus titulares.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+    document.getElementById('menu-btn').addEventListener('click', function () {
+      var nav = document.getElementById('mobile-nav');
+      var open = nav.classList.toggle('hidden');
+      this.setAttribute('aria-expanded', !open);
+      this.setAttribute('aria-label', open ? 'Abrir menú' : 'Cerrar menú');
+    });
+    document.querySelectorAll('.mobile-link').forEach(function (a) {
+      a.addEventListener('click', function () {
+        document.getElementById('mobile-nav').classList.add('hidden');
+        document.getElementById('menu-btn').setAttribute('aria-expanded', 'false');
+      });
+    });
+    var waBase = 'https://wa.me/34123456789?text=';
+    document.querySelectorAll('.whatsapp-product').forEach(function (el) {
+      el.addEventListener('click', function (e) {
+        var name = this.getAttribute('data-product');
+        if (name) {
+          e.preventDefault();
+          var msg = encodeURIComponent('Hola, me interesa: ' + name + ' (BrickVault)');
+          window.open(waBase + msg, '_blank', 'noopener,noreferrer');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
